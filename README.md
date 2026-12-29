@@ -1,12 +1,10 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&text=Barath%20Kishan%20D&fontSize=38&fontColor=c0caf5&animation=twinkling&color=0:7aa2f7,100:bb9af7&section=header" alt="Barath Kishan D" width="100%" />
+# Barath Kishan D
 
 **M.Sc. Informatik · AI/ML · Spring Boot · React · Leibniz University Hannover**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=Software+engineering;Event-driven+systems;AI%2FML+and+Monte+Carlo+Tree+Search" alt="Software engineering, event-driven systems, AI and machine learning" />
+**Portfolio: https://barathkishan.vercel.app**
 
-</div>
+Software engineering · Event-driven systems · AI/ML and Monte Carlo Tree Search
 
 M.Sc. student in Hannover with 2+ years of professional experience building post-trade finance systems across middleware, simulation, and reconciliation. Focused on AI/ML; daily work includes Java, Spring Boot, Kafka, IBM MQ, React, Angular, SQL, and AWS.
 
@@ -15,11 +13,9 @@ English — fluent   German — B2
 Open to Werkstudent roles · 20 h/week during term · full-time during breaks · remote
 ```
 
+**Stack:** Java · Spring Boot · Kafka · React · Angular · Python · SQL · AWS
+
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,react,angular,python,mysql,aws&theme=dark" alt="Java, Spring, Kafka, React, Angular, Python, SQL, AWS" />
-
-<br />
 
 ![Java](https://img.shields.io/badge/Java-1a1b26?style=for-the-badge&logo=openjdk&logoColor=7aa2f7)
 <img src="./assets/ai-ml.svg" alt="AI/ML" height="28" />
@@ -31,17 +27,16 @@ Open to Werkstudent roles · 20 h/week during term · full-time during breaks ·
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Event Bus](https://github.com/barathkishan/Event-Bus) | Type-safe, thread-safe in-memory Java event bus; published on Maven Central | Java 17, SLF4J |
-| [Enma](https://github.com/barathkishan/Enma_ChessEngine) | Neural chess engine using Monte Carlo Tree Search | Python, Java |
-| [Uncertainty Visualizer](https://github.com/barathkishan/Uncertainity-Visualizer) | Real-time heatmaps of MCTS rollout confidence and uncertainty | Python, JavaScript |
+| Lardex | Offline-first iOS pantry, meal-plan, nutrition and workout app with an MCP server — private repository, public case study pending | Swift, Cloudflare Workers |
+| [Event Bus](https://github.com/barathkishan/Event-Bus) | Type-safe, thread-safe in-memory Java event bus; published on Maven Central as `io.github.barathkishan:event-bus` | Java 17, SLF4J |
+| [Enma](https://github.com/barathkishan/Enma_ChessEngine) | Style-controllable chess engine using Monte Carlo Tree Search | Spring Boot, React, TypeScript |
+| [Uncertainty Visualizer](https://github.com/barathkishan/Uncertainity-Visualizer) | Real-time heatmaps of MCTS rollout confidence and uncertainty | Python (FastAPI), React, TypeScript |
+
+More detail on each project, in English and German, is on the [portfolio site](https://barathkishan.vercel.app).
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge)](https://linkedin.com/in/barathkishan/)
 [![Email](./assets/email.svg)](mailto:barath2002kishan@gmail.com)
 
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=75&animation=twinkling&color=0:bb9af7,100:7aa2f7&section=footer" alt="" width="100%" />
 </div>
